@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+
+# KiCad backup files
+*-backups/
+*-backup/
+*.bak
+*.bck
+
+# KiCad autosave files
+_autosave-*
+
+# KiCad cache and temporary files
+fp-info-cache
+*.net
+*.kicad_prl
+
+# Lock files
+*.lck
+
+# Freerouting temporary files
+*.dsn
+temp-*.dsn
+
+# Simulation files
+*.sim
+
+# Rescue files
+*-rescue.kicad_*
+*-rescue.lib
+*-rescue.dcm
+
+# Temporary files
+*~
+*.tmp
+*.swp
+*.swo
+
+# Fabrication output (uncomment if you don't want to track production files)
+# production/
+# gerber/
+# drill/
+# bom/
