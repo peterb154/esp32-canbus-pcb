@@ -144,7 +144,9 @@ F16-ESP32-panel-v3/
 
 ## License
 
-This hardware design is provided as-is for educational and hobbyist use. Check with relevant authorities before using in actual aircraft systems.
+© 2025 Brian Peterson. Licensed under the CERN Open Hardware Licence Version 2 - Permissive ([CERN-OHL-P-2.0](LICENSE)).
+
+Component footprints and symbols from the KiCad and JLCPCB/LCSC libraries keep their own terms.
 
 ## Safety Notice
 
