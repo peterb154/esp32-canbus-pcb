@@ -4,7 +4,7 @@ An ESP32-based interface panel PCB designed for F-16 flight simulator control sy
 
 ## Features
 
-- **Power Regulation**: 12V to 3.3V/5V buck converter (TPS62902RPJR) for stable ESP32 operation
+- **Power Regulation**: 12V to 5V buck converter (TPS62902RPJR) for the ESP32, backlighting and panel
 - **CAN Bus Interface**: Integrated SN65HVD230DR CAN transceiver with optional 120Ω termination
 - **ESP32 Breakout**: Dual 22-pin headers for direct ESP32 DevKit mounting
 - **Switching Control**: N-channel MOSFET for driving external loads
@@ -15,7 +15,7 @@ An ESP32-based interface panel PCB designed for F-16 flight simulator control sy
 
 ### Power Supply
 - **Input Voltage**: +12V (aircraft power)
-- **Output Voltages**: +5V, +3.3V
+- **Output Voltage**: +5V (the CAN transceiver's +3.3V comes from the ESP32 module)
 - **Buck Converter**: TPS62902RPJR (up to 2A output)
 - **Inductor**: 1µH power inductor
 
@@ -101,7 +101,7 @@ Complete BOM with datasheets available in `F16-ESP32-panel-v3.csv`.
 ### Power Connection
 1. Connect +12V input to designated power pins
 2. Ensure proper ground connection
-3. Board will regulate to +5V and +3.3V for ESP32
+3. Board will regulate to +5V for the ESP32
 
 ### ESP32 Installation
 1. Insert ESP32 DevKit module into J11 and J12 headers

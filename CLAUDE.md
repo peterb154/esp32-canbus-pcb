@@ -9,7 +9,7 @@ This is a KiCad PCB design project for an F-16 ESP32 interface panel (v3). The b
 ## Key Components
 
 - **U1 (SN65HVD230DR)**: CAN transceiver for CAN bus communication
-- **U2 (TPS62902RPJR)**: Buck converter for voltage regulation (12V to 3.3V/5V)
+- **U2 (TPS62902RPJR)**: Buck converter for voltage regulation (12V to 5V)
 - **U3 (1µH inductor)**: Power supply filtering
 - **U4 (AO3400A)**: N-channel MOSFET for switching applications
 - **J11, J12**: Main 22-pin headers for ESP32 module connection
@@ -21,7 +21,7 @@ This is a KiCad PCB design project for an F-16 ESP32 interface panel (v3). The b
 The board handles three voltage domains:
 - **+12V**: Input power from aircraft systems
 - **+5V**: Regulated output from buck converter
-- **+3.3V**: Secondary regulated voltage
+- **+3.3V**: From the ESP32 module, for the CAN transceiver
 - **GND**: Common ground
 
 Power nets use the `PWR_MED` netclass with 1.0mm track width for adequate current handling. The switching node (`SW_OUT`) uses the `SWITCHING` netclass.
